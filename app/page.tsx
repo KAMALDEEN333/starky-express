@@ -18,29 +18,29 @@ export default function HomePage() {
       {/* Header */}
       <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <div className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-gradient-to-r from-amber-600 to-orange-600 rounded-lg flex items-center justify-center">
+          <div className="flex items-center space-x-2 animate-slide-in">
+            <div className="w-8 h-8 bg-gradient-to-r from-amber-600 to-orange-600 rounded-lg flex items-center justify-center hover:scale-110 transition-transform duration-200">
               <BarChart3 className="w-5 h-5 text-white" />
             </div>
-            <span className="text-xl font-bold text-gray-900">Nairo Exchange</span>
+            <span className="text-xl font-bold text-gray-900 hover:text-amber-600 transition-colors duration-200">Nairo Exchange</span>
           </div>
-          <nav className="hidden md:flex items-center space-x-8">
-            <Link href="#markets" className="text-gray-600 hover:text-gray-900 transition-colors">
+          <nav className="hidden md:flex items-center space-x-8 animate-fade-in">
+            <Link href="#markets" className="text-gray-600 hover:text-amber-600 transition-colors duration-200 hover:scale-105 transform">
               Markets
             </Link>
-            <Link href="#trading" className="text-gray-600 hover:text-gray-900 transition-colors">
+            <Link href="#trading" className="text-gray-600 hover:text-amber-600 transition-colors duration-200 hover:scale-105 transform">
               Trading
             </Link>
-            <Link href="/about" className="text-gray-600 hover:text-gray-900 transition-colors">
+            <Link href="/about" className="text-gray-600 hover:text-amber-600 transition-colors duration-200 hover:scale-105 transform">
               About
             </Link>
           </nav>
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-4 animate-fade-up">
             <Link href="/signin">
-              <Button variant="ghost">Sign In</Button>
+              <Button variant="ghost" className="hover:scale-105 transition-transform duration-200">Sign In</Button>
             </Link>
             <Link href="/signup">
-              <Button className="bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700">
+              <Button className="bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 hover:scale-105 transition-transform duration-200">
                 Get Started
               </Button>
             </Link>

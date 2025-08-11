@@ -12,18 +12,21 @@ export default function AboutPage() {
       role: "CEO & Co-Founder",
       bio: "Former Goldman Sachs VP with 15+ years in traditional finance and blockchain technology.",
       image: "/placeholder.svg?height=200&width=200",
+      delay: "0",
     },
     {
       name: "Michael Chen",
       role: "CTO & Co-Founder",
       bio: "Ex-Google engineer specializing in high-frequency trading systems and blockchain infrastructure.",
       image: "/placeholder.svg?height=200&width=200",
+      delay: "200",
     },
     {
       name: "David Rodriguez",
       role: "Head of Security",
       bio: "Cybersecurity expert with experience at major exchanges, ensuring institutional-grade security.",
       image: "/placeholder.svg?height=200&width=200",
+      delay: "400",
     },
   ]
 
@@ -80,17 +83,17 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="py-20 px-4">
         <div className="container mx-auto text-center">
-          <Badge className="mb-4 bg-amber-100 text-amber-800 border-amber-200" variant="secondary">
+          <Badge className="mb-4 bg-amber-100 text-amber-800 border-amber-200 animate-fade-in" variant="secondary">
             About Nairo Exchange
           </Badge>
-          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight animate-fade-in-up">
             Building the Future of
-            <span className="bg-gradient-to-r from-amber-600 to-orange-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-amber-600 to-orange-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 inline-block">
               {" "}
               Crypto Trading
             </span>
           </h1>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
             Founded in 2021, Nairo Exchange has grown to become one of the world's leading cryptocurrency trading
             platforms, serving over 2 million traders across 50+ countries with institutional-grade security and
             lightning-fast execution.
@@ -140,8 +143,8 @@ export default function AboutPage() {
       {/* Values Section */}
       <section className="py-20 px-4 bg-amber-50">
         <div className="container mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Our Core Values</h2>
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4 hover:text-amber-600 transition-colors duration-300">Our Core Values</h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               These principles guide everything we do at Nairo Exchange
             </p>
