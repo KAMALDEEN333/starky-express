@@ -8,21 +8,21 @@ import Image from "next/image"
 export default function AboutPage() {
   const teamMembers = [
     {
-      name: "Sarah Johnson",
+      name: "Joao Pedro",
       role: "CEO & Co-Founder",
       bio: "Former Goldman Sachs VP with 15+ years in traditional finance and blockchain technology.",
       image: "/placeholder.svg?height=200&width=200",
-      delay: "0",
+      delay: "100",
     },
     {
-      name: "Michael Chen",
+      name: "William Estevao",
       role: "CTO & Co-Founder",
       bio: "Ex-Google engineer specializing in high-frequency trading systems and blockchain infrastructure.",
       image: "/placeholder.svg?height=200&width=200",
       delay: "200",
     },
     {
-      name: "David Rodriguez",
+      name: "Cole palmer",
       role: "Head of Security",
       bio: "Cybersecurity expert with experience at major exchanges, ensuring institutional-grade security.",
       image: "/placeholder.svg?height=200&width=200",
@@ -32,14 +32,14 @@ export default function AboutPage() {
 
   const milestones = [
     {
-      year: "2021",
+      year: "2022",
       event: "Nairo Exchange founded",
       description: "Started with a vision to democratize crypto trading",
     },
-    { year: "2022", event: "Series A Funding", description: "Raised $50M to expand our platform and team" },
-    { year: "2023", event: "1M+ Users", description: "Reached over 1 million registered traders worldwide" },
+    { year: "2023", event: "Series A Funding", description: "Raised $50M to expand our platform and team" },
+    { year: "2024", event: "1M+ Users", description: "Reached over 1 million registered traders worldwide" },
     {
-      year: "2024",
+      year: "2025",
       event: "Global Expansion",
       description: "Launched in 50+ countries with full regulatory compliance",
     },
@@ -81,25 +81,23 @@ export default function AboutPage() {
       </header>
 
       {/* Hero Section */}
-      <section className="py-20 px-4">
-        <div className="container mx-auto text-center">
-          <Badge className="mb-4 bg-amber-100 text-amber-800 border-amber-200 animate-fade-in" variant="secondary">
-            About Nairo Exchange
-          </Badge>
-          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight animate-fade-in-up">
-            Building the Future of
-            <span className="bg-gradient-to-r from-amber-600 to-orange-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 inline-block">
-              {" "}
-              Crypto Trading
-            </span>
-          </h1>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-            Founded in 2021, Nairo Exchange has grown to become one of the world's leading cryptocurrency trading
-            platforms, serving over 2 million traders across 50+ countries with institutional-grade security and
-            lightning-fast execution.
-          </p>
-        </div>
-      </section>
+      <section className="py-20 px-4 relative overflow-hidden">
+  <div className="absolute inset-0 bg-gradient-to-b from-amber-100/30 to-transparent pointer-events-none" />
+  <div className="container mx-auto text-center relative z-10">
+    <Badge className="mb-4 bg-amber-100 text-amber-800 border-amber-200 shadow-sm animate-fade-in">
+      About Nairo Exchange
+    </Badge>
+    <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight animate-fade-in-up">
+      Building the Future of
+      <span className="bg-gradient-to-r from-amber-600 to-orange-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 inline-block">
+        Crypto Trading
+      </span>
+    </h1>
+    <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
+      Founded in 2021, Nairo Exchange has grown to become...
+    </p>
+  </div>
+</section>
 
       {/* Mission Section */}
       <section className="py-20 px-4 bg-white">
